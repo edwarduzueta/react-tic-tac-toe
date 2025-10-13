@@ -1,0 +1,11 @@
+{
+  "name": "react-tic-tac-toe-root",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "npm --prefix ttt start",
+    "install": "npm --prefix ttt install",
+    "build": "npm --prefix ttt run build",
+    "preview": "npm --prefix ttt run preview"
+  }
+}
